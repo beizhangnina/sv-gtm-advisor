@@ -46,22 +46,22 @@ others have already stepped on the rake.
 
 All sources are first-hand GTM practice. **Synced every Saturday**; new sources are added over time.
 
-> **Last sync**: 2026-11-29 10:09 PT · **1,868** notes in total (images synced).
+> **Last sync**: 2026-12-06 10:09 PT · **1,882** notes in total (images synced).
 
 | Source | Articles | Span | Good for |
 |---|---|---|---|
-| **Lenny's Newsletter** | 537 | 2019 – now | Product, growth, PLG, pricing, teams & careers; lots of interviews and data |
-| **Growth Unhinged** | 249 | 2021 – now | B2B SaaS growth in practice: free trials, pricing, PLG conversion, metrics |
+| **Lenny's Newsletter** | 541 | 2019 – now | Product, growth, PLG, pricing, teams & careers; lots of interviews and data |
+| **Growth Unhinged** | 251 | 2021 – now | B2B SaaS growth in practice: free trials, pricing, PLG conversion, metrics |
 | **Marketing Ideas** | 208 | 2023 – now | Concrete weekly marketing plays and examples you can use right away |
 | **Fletch PMM** | 137 | — | **Website positioning before/after teardowns**, with full-page screenshots |
 | **MRR Unlocked** | 131 | 2021 – now | Founder-led early GTM: cold email, LinkedIn, sales demos, positioning worksheets |
-| **Behind the Craft** | 122 | 2016 – now | Peter Yang on building AI products, using AI tools, and growing as a PM |
-| **Elena's Growth Scoop** | 66 | 2023 – now | Elena Verna on PLG, freemium, pricing, and growth teams in the AI era |
+| **Behind the Craft** | 123 | 2016 – now | Peter Yang on building AI products, using AI tools, and growing as a PM |
+| **Elena's Growth Scoop** | 67 | 2023 – now | Elena Verna on PLG, freemium, pricing, and growth teams in the AI era |
 | **MKT1** | 44 | 2020 – now | Emily Kramer on B2B marketing: Claude / MCP workflows, team and strategy |
-| **Growth Memo** | 37 | 2018 – now | Kevin Indig on SEO and AI search: ranking factors, content strategy, AI traffic shifts |
-| **GTM Strategist** | 11 | 2026 – now | Maja Voje on B2B GTM: viral launches, LinkedIn, ads and referrals |
-| **JRNY PPL** | 2 | 2026 – now | Drew Price's Lifecycle Signal: the gap between knowing and doing, activation and retention |
-| **Playbooks** | 279 | — | Structured playbooks (incl. PR: newsjacking, Chuwu-PR-OS): pricing, launches, GEO, PR & crisis |
+| **Growth Memo** | 40 | 2018 – now | Kevin Indig on SEO and AI search: ranking factors, content strategy, AI traffic shifts |
+| **GTM Strategist** | 12 | 2026 – now | Maja Voje on B2B GTM: viral launches, LinkedIn, ads and referrals |
+| **JRNY PPL** | 3 | 2026 – now | Drew Price's Lifecycle Signal: the gap between knowing and doing, activation and retention |
+| **Playbooks** | 280 | — | Structured playbooks (incl. PR: newsjacking, Chuwu-PR-OS): pricing, launches, GEO, PR & crisis |
 | **Case studies & industry notes** | 23 | 2024 – now | Single-company GTM breakdowns (e.g. Meshy, Corgi, viral launches on X) |
 | **Product** | 22 | 2026 – now | Product notes on AI / agents and startup gaps |
 
